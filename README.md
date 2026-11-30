@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-
-=======
 # ICPC Tanta Community Website
 
 A Vite + React project for the ICPC Tanta community, built with TypeScript and client-side routing.
