@@ -64,4 +64,3 @@ npm run preview
 ## License
 
 This project is currently private and not licensed for public distribution.
->>>>>>> 96bdea5 (Add workspace configuration and new assets)
